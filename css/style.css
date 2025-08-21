@@ -112,7 +112,7 @@
       }
       body, .container, .card, .portfolio-card, section, .row, .form-control, p, h2, h5 {
         font-size: 1.25rem !important;
-        font-family: cursive !important;
+        font-family: serif !important;
       }
       .highlight1 {
         color: #00c3ff !important;
@@ -335,4 +335,5 @@
         transform: scale(1.08);
         box-shadow: 0 0 32px 6px #00c3ff, 0 8px 32px rgba(0,144,195,0.23);
         z-index: 2;
+
       }
